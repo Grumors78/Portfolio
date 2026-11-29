@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dominion | Frontend Developer</title>
+    <meta name="description" content="Dominion portfolio - Frontend Developer and aspiring full-stack engineer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <script>document.documentElement.classList.add("js");</script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <div class="logo">Dominion</div>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="#home">Home</a>
+          <a href="#projects">Projects</a>
+          <a href="#about">About</a>
+        </nav>
+        <button class="nav-button">Contact</button>
+      </header>
+
+      <main>
+        <section class="hero" id="home">
+          <div class="hero-copy">
+            <p class="eyebrow">Hey, I'm Dominion</p>
+            <h1>Frontend Developer</h1>
+            <p class="intro">
+              I build practical, real-world web tools from clean, usable interfaces to
+              the backend systems that power them. I’m a web developer and freelancer
+              based in Nigeria, growing from frontend into full-stack development.
+            </p>
+            <div class="hero-actions">
+              <a href="https://github.com/Grumors78" target="_blank" rel="noreferrer" class="primary-btn">Get in Touch</a>
+              <a href="#projects" class="secondary-btn">Browse Projects</a>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-label="Profile portrait">
+            <div class="portrait-ring">
+              <img
+                src="assets/profile.jpeg"
+                alt="Dominion profile portrait"
+                class="portrait"
+              />
+            </div>
+          </div>
+        </section>
+
+        <section class="projects" id="projects">
+          <h2 data-reveal>Projects.</h2>
+          <div class="projects-grid">
+
+          <article class="project-card" data-reveal style="--i:0">
+            <div class="project-head">
+              <div class="project-marker">FlashVTU</div>
+              <a href="https://github.com/Grumors78/flashVTU" target="_blank" rel="noreferrer" class="project-icon" aria-label="FlashVTU repository">↗</a>
+            </div>
+            <div class="project-visual project-visual-one">
+              <div class="mock-window">
+                <div class="mock-bar"></div>
+                <div class="mock-lines">
+                  <span></span><span></span><span></span><span></span>
+                </div>
+              </div>
+            </div>
+            <p>
+              A VTU platform built for the Nigerian market with wallet management,
+              transaction control, and reconciliation features on a Node.js/Express/MongoDB stack.
+            </p>
+          </article>
+
+          <article class="project-card" data-reveal style="--i:1">
+            <div class="project-head">
+              <div class="project-marker">BIOS</div>
+              <a href="https://github.com/Grumors78/BIOS" target="_blank" rel="noreferrer" class="project-icon" aria-label="BIOS repository">↗</a>
+            </div>
+            <div class="project-visual project-visual-two">
+              <div class="headphones"></div>
+            </div>
+            <p>
+              A school department web app with MongoDB persistence, Brevo email integration,
+              Cloudinary image storage, and a student gallery with lightbox browsing.
+            </p>
+          </article>
+
+          <article class="project-card" data-reveal style="--i:2">
+            <div class="project-head">
+              <div class="project-marker">Pharmacobot</div>
+              <a href="https://github.com/Grumors78/Grumors78" target="_blank" rel="noreferrer" class="project-icon" aria-label="Pharmacobot profile">↗</a>
+            </div>
+            <div class="project-visual project-visual-three">
+              <div class="map-card"></div>
+            </div>
+            <p>
+              A pharmacy chatbot and AI assistant focused on practical healthcare support and user-friendly interaction.
+            </p>
+          </article>
+
+          <article class="project-card" data-reveal style="--i:3">
+            <div class="project-head">
+              <div class="project-marker">MARS</div>
+              <a href="https://github.com/Grumors78/MARS" target="_blank" rel="noreferrer" class="project-icon" aria-label="MARS repository">↗</a>
+            </div>
+            <div class="project-visual project-visual-four">
+              <div class="food-photo"></div>
+            </div>
+            <p>
+              A JavaScript project showcasing experimentation and product-building work as part of my growth in front-end and full-stack development.
+            </p>
+          </article>
+          </div>
+        </section>
+
+        <section class="experience" id="about">
+          <h2>Experience.</h2>
+          <div class="experience-list">
+            <div class="experience-row">
+              <div class="company">Freelance</div>
+              <div class="role">Web Developer</div>
+              <div class="date">2023 - Present</div>
+            </div>
+            <div class="experience-row">
+              <div class="company">NDU</div>
+              <div class="role">Student</div>
+              <div class="date">Ongoing</div>
+            </div>
+            <div class="experience-row">
+              <div class="company">Frontend</div>
+              <div class="role">Self-taught builder</div>
+              <div class="date">2019 - Present</div>
+            </div>
+            <div class="experience-row">
+              <div class="company">Projects</div>
+              <div class="role">FlashVTU, BIOS, MARS</div>
+              <div class="date">2024 - Present</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="skills" id="skills">
+          <h2 data-reveal>Skills.</h2>
+          <div class="skills-grid">
+            <div class="skill-group" data-reveal style="--i:0">
+              <h3>Web Design</h3>
+              <ul>
+                <li>UI/UX Design</li>
+                <li>Responsive UI</li>
+                <li>Landing Pages</li>
+                <li>Usability</li>
+              </ul>
+            </div>
+
+            <div class="skill-group" data-reveal style="--i:1">
+              <h3>Frontend</h3>
+              <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>React</li>
+              </ul>
+            </div>
+
+            <div class="skill-group" data-reveal style="--i:2">
+              <h3>Backend</h3>
+              <ul>
+                <li>Node.js</li>
+                <li>Express</li>
+                <li>MongoDB</li>
+                <li>API Integration</li>
+              </ul>
+            </div>
+
+            <div class="skill-group" data-reveal style="--i:3">
+              <h3>Tools</h3>
+              <ul>
+                <li>GitHub</li>
+                <li>Render</li>
+                <li>Cloudinary</li>
+                <li>Brevo</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="story">
+          <h2>My Story.</h2>
+          <p>
+            I’m Dominion, a web developer and freelancer based in Nigeria. I’m studying
+            at Niger Delta University while building practical products that solve real
+            problems and sharpen my software engineering skills.
+          </p>
+          <p>
+            My journey is rooted in learning by shipping. I enjoy turning ideas into
+            interfaces and systems that people can actually use, whether it’s a student
+            portal, a VTU platform, or a pharmacy assistant.
+          </p>
+          <p>
+            I’m growing from frontend into full-stack development, building with HTML,
+            CSS, JavaScript, Node.js, Express, MongoDB, and cloud tools. I believe the
+            best way to learn is by building products and improving them through real use.
+          </p>
+        </section>
+      </main>
+
+      <section class="contact-banner" id="contact" data-reveal>
+        <div class="contact-copy">
+          <h3>Interested in working together?</h3>
+        </div>
+        <div class="cta-buttons">
+          <a href="https://github.com/Grumors78" target="_blank" rel="noreferrer" class="primary-btn">Get in Touch</a>
+          <a href="#projects" class="secondary-btn">Browse Projects</a>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <div class="footer-nav">
+          <a href="#home">Home</a>
+          <a href="#projects">Projects</a>
+          <a href="#about">About</a>
+          <a href="https://github.com/Grumors78" target="_blank" rel="noreferrer">Contact</a>
+        </div>
+        <div class="socials" aria-label="Social links">
+          <a href="https://github.com/Grumors78" target="_blank" rel="noreferrer">◎</a>
+          <a href="https://github.com/Grumors78?tab=repositories" target="_blank" rel="noreferrer">◌</a>
+          <a href="https://github.com/Grumors78" target="_blank" rel="noreferrer">◍</a>
+        </div>
+        <div class="copyright">© 2025 All rights reserved.</div>
+      </footer>
+    </div>
+    <script src="main.js" defer></script>
+  </body>
+</html>
